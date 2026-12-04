@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/beancount](https://github.com/robinvdvleuten/beancount) - Fast, lightweight Beancount parser, formatter and editor written in Go (2 days ago)
-- [mijnverbruik/dsmr](https://github.com/mijnverbruik/dsmr) - A library for parsing Dutch Smart Meter Requirements (DSMR) telegram data (3 days ago)
-- [robinvdvleuten/sjabloon](https://github.com/robinvdvleuten/sjabloon) - Tiny, CSP-safe template engine for JavaScript (2 weeks ago)
+- [robinvdvleuten/tzatziki](https://github.com/robinvdvleuten/tzatziki) - Turn Go time zones into iCalendar VTIMEZONEs and back. (today)
+- [robinvdvleuten/sjabloon](https://github.com/robinvdvleuten/sjabloon) - Tiny, CSP-safe template engine for JavaScript (today)
+- [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) - Tiny, CSP-safe JSONPath engine for JavaScript (today)
 
 #### 🌱 My latest projects
 
@@ -14,12 +14,12 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.53.0](https://github.com/fallow-rs/fallow/releases/tag/v3.53.0), 1 day ago) - Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI, GitHub Action, LSP, MCP, and VS Code. Rust, MIT licensed.
-- [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.0](https://github.com/emersion/go-webdav/releases/tag/v0.8.0), 1 week ago) - A Go library for WebDAV, CalDAV and CardDAV
-- [commerceguys/addressing](https://github.com/commerceguys/addressing) ([v2.3.3](https://github.com/commerceguys/addressing/releases/tag/v2.3.3), 2 weeks ago) - A PHP addressing library, powered by CLDR and Google&#39;s address data.
+- [robinvdvleuten/hearsay](https://github.com/robinvdvleuten/hearsay) ([v0.1.1](https://github.com/robinvdvleuten/hearsay/releases/tag/v0.1.1), today) - Find a provider&#39;s IMAP and CalDAV servers from an email address.
+- [robinvdvleuten/tzatziki](https://github.com/robinvdvleuten/tzatziki) ([v0.2.0](https://github.com/robinvdvleuten/tzatziki/releases/tag/v0.2.0), today) - Turn Go time zones into iCalendar VTIMEZONEs and back.
+- [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) ([v1.0.1](https://github.com/robinvdvleuten/hlsdl/releases/tag/v1.0.1), today) - A small Go CLI for downloading HSL streams
 
 #### 🔨 Latest Pull Requests I published
 
-- [chore(main): release 2.0.0](https://github.com/mijnverbruik/dsmr/pull/101) on [mijnverbruik/dsmr](https://github.com/mijnverbruik/dsmr) (3 days ago)
-- [test: add round-trip property test with StreamData](https://github.com/mijnverbruik/dsmr/pull/100) on [mijnverbruik/dsmr](https://github.com/mijnverbruik/dsmr) (3 days ago)
-- [ci: format the fuzz workflow](https://github.com/robinvdvleuten/treffer/pull/60) on [robinvdvleuten/treffer](https://github.com/robinvdvleuten/treffer) (2 weeks ago)
+- [chore(main): release 1.0.1](https://github.com/robinvdvleuten/hlsdl/pull/11) on [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) (today)
+- [chore(main): release 0.13.1](https://github.com/robinvdvleuten/xprsn/pull/78) on [robinvdvleuten/xprsn](https://github.com/robinvdvleuten/xprsn) (today)
+- [chore(main): release 0.9.2](https://github.com/robinvdvleuten/padvinder/pull/86) on [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) (today)
