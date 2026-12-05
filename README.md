@@ -14,9 +14,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [robinvdvleuten/lezer-beancount](https://github.com/robinvdvleuten/lezer-beancount) ([v1.1.1](https://github.com/robinvdvleuten/lezer-beancount/releases/tag/v1.1.1), today) - Beancount grammar for the lezer parser system
 - [robinvdvleuten/hearsay](https://github.com/robinvdvleuten/hearsay) ([v0.1.1](https://github.com/robinvdvleuten/hearsay/releases/tag/v0.1.1), 1 day ago) - Find a provider&#39;s IMAP and CalDAV servers from an email address.
 - [robinvdvleuten/tzatziki](https://github.com/robinvdvleuten/tzatziki) ([v0.2.0](https://github.com/robinvdvleuten/tzatziki/releases/tag/v0.2.0), 1 day ago) - Turn Go time zones into iCalendar VTIMEZONEs and back.
-- [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) ([v1.0.1](https://github.com/robinvdvleuten/hlsdl/releases/tag/v1.0.1), 1 day ago) - A small Go CLI for downloading HSL streams
 
 #### 🔨 Latest Pull Requests I published
 
