@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/sjabloon](https://github.com/robinvdvleuten/sjabloon) - Tiny, CSP-safe template engine for JavaScript (1 day ago)
-- [robinvdvleuten/lezer-beancount](https://github.com/robinvdvleuten/lezer-beancount) - Beancount grammar for the lezer parser system (3 days ago)
-- [robinvdvleuten/pim-mcp](https://github.com/robinvdvleuten/pim-mcp) - One login for your agent’s mail and calendar: an MCP server for IMAP and CalDAV (4 days ago)
+- [robinvdvleuten/werkmap](https://github.com/robinvdvleuten/werkmap) - Tiny, CSP-safe OOXML spreadsheet writer (today)
+- [robinvdvleuten/sjabloon](https://github.com/robinvdvleuten/sjabloon) - Tiny, CSP-safe template engine for JavaScript (today)
+- [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) - Tiny, CSP-safe JSONPath engine for JavaScript (today)
 
 #### 🌱 My latest projects
 
@@ -14,7 +14,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.54.0](https://github.com/fallow-rs/fallow/releases/tag/v3.54.0), 2 days ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
+- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.55.0](https://github.com/fallow-rs/fallow/releases/tag/v3.55.0), today) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
 - [robinvdvleuten/lezer-beancount](https://github.com/robinvdvleuten/lezer-beancount) ([v1.1.1](https://github.com/robinvdvleuten/lezer-beancount/releases/tag/v1.1.1), 3 days ago) - Beancount grammar for the lezer parser system
 - [robinvdvleuten/hearsay](https://github.com/robinvdvleuten/hearsay) ([v0.1.1](https://github.com/robinvdvleuten/hearsay/releases/tag/v0.1.1), 4 days ago) - Find a provider&#39;s IMAP and CalDAV servers from an email address.
 
