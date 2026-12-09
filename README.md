@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/werkmap](https://github.com/robinvdvleuten/werkmap) - Tiny, CSP-safe OOXML spreadsheet writer (1 day ago)
+- [robinvdvleuten/waarmerk](https://github.com/robinvdvleuten/waarmerk) - Tiny and spoof-proof located diagnostics for JavaScript parsers (1 day ago)
 - [robinvdvleuten/sjabloon](https://github.com/robinvdvleuten/sjabloon) - Tiny, CSP-safe template engine for JavaScript (1 day ago)
 - [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) - Tiny, CSP-safe JSONPath engine for JavaScript (1 day ago)
 
