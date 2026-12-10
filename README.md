@@ -14,9 +14,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.1](https://github.com/emersion/go-webdav/releases/tag/v0.8.1), today) - A Go library for WebDAV, CalDAV and CardDAV
 - [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.56.0](https://github.com/fallow-rs/fallow/releases/tag/v3.56.0), 1 day ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
 - [robinvdvleuten/lezer-beancount](https://github.com/robinvdvleuten/lezer-beancount) ([v1.1.1](https://github.com/robinvdvleuten/lezer-beancount/releases/tag/v1.1.1), 5 days ago) - Beancount grammar for the lezer parser system
-- [robinvdvleuten/hearsay](https://github.com/robinvdvleuten/hearsay) ([v0.1.1](https://github.com/robinvdvleuten/hearsay/releases/tag/v0.1.1), 6 days ago) - Find a provider&#39;s IMAP and CalDAV servers from an email address.
 
 #### 🔨 Latest Pull Requests I published
 
