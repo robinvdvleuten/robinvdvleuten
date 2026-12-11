@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/waarmerk](https://github.com/robinvdvleuten/waarmerk) - Tiny and spoof-proof located diagnostics for JavaScript parsers (2 days ago)
-- [robinvdvleuten/sjabloon](https://github.com/robinvdvleuten/sjabloon) - Tiny, CSP-safe template engine for JavaScript (2 days ago)
-- [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) - Tiny, CSP-safe JSONPath engine for JavaScript (2 days ago)
+- [robinvdvleuten/waarmerk](https://github.com/robinvdvleuten/waarmerk) - Tiny and spoof-proof located diagnostics for JavaScript parsers (3 days ago)
+- [robinvdvleuten/sjabloon](https://github.com/robinvdvleuten/sjabloon) - Tiny, CSP-safe template engine for JavaScript (3 days ago)
+- [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) - Tiny, CSP-safe JSONPath engine for JavaScript (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -14,12 +14,12 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.1](https://github.com/emersion/go-webdav/releases/tag/v0.8.1), today) - A Go library for WebDAV, CalDAV and CardDAV
-- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.56.0](https://github.com/fallow-rs/fallow/releases/tag/v3.56.0), 1 day ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
-- [robinvdvleuten/lezer-beancount](https://github.com/robinvdvleuten/lezer-beancount) ([v1.1.1](https://github.com/robinvdvleuten/lezer-beancount/releases/tag/v1.1.1), 5 days ago) - Beancount grammar for the lezer parser system
+- [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.1](https://github.com/emersion/go-webdav/releases/tag/v0.8.1), 1 day ago) - A Go library for WebDAV, CalDAV and CardDAV
+- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.56.0](https://github.com/fallow-rs/fallow/releases/tag/v3.56.0), 2 days ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
+- [robinvdvleuten/lezer-beancount](https://github.com/robinvdvleuten/lezer-beancount) ([v1.1.1](https://github.com/robinvdvleuten/lezer-beancount/releases/tag/v1.1.1), 6 days ago) - Beancount grammar for the lezer parser system
 
 #### 🔨 Latest Pull Requests I published
 
-- [chore(main): release 1.0.1](https://github.com/robinvdvleuten/hlsdl/pull/11) on [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) (6 days ago)
-- [chore(main): release 0.13.1](https://github.com/robinvdvleuten/xprsn/pull/78) on [robinvdvleuten/xprsn](https://github.com/robinvdvleuten/xprsn) (6 days ago)
-- [chore(main): release 0.9.2](https://github.com/robinvdvleuten/padvinder/pull/86) on [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) (6 days ago)
+- [chore(main): release 1.0.1](https://github.com/robinvdvleuten/hlsdl/pull/11) on [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) (1 week ago)
+- [chore(main): release 0.13.1](https://github.com/robinvdvleuten/xprsn/pull/78) on [robinvdvleuten/xprsn](https://github.com/robinvdvleuten/xprsn) (1 week ago)
+- [chore(main): release 0.9.2](https://github.com/robinvdvleuten/padvinder/pull/86) on [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) (1 week ago)
