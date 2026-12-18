@@ -14,12 +14,12 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.59.0](https://github.com/fallow-rs/fallow/releases/tag/v3.59.0), today) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
-- [commerceguys/addressing](https://github.com/commerceguys/addressing) ([v2.4.0](https://github.com/commerceguys/addressing/releases/tag/v2.4.0), 3 days ago) - A PHP addressing library, powered by CLDR and Google&#39;s address data.
+- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.59.0](https://github.com/fallow-rs/fallow/releases/tag/v3.59.0), 1 day ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
+- [commerceguys/addressing](https://github.com/commerceguys/addressing) ([v2.4.0](https://github.com/commerceguys/addressing/releases/tag/v2.4.0), 4 days ago) - A PHP addressing library, powered by CLDR and Google&#39;s address data.
 - [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.1](https://github.com/emersion/go-webdav/releases/tag/v0.8.1), 1 week ago) - A Go library for WebDAV, CalDAV and CardDAV
 
 #### 🔨 Latest Pull Requests I published
 
-- [chore(main): release 1.0.1](https://github.com/robinvdvleuten/hlsdl/pull/11) on [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) (1 week ago)
-- [chore(main): release 0.13.1](https://github.com/robinvdvleuten/xprsn/pull/78) on [robinvdvleuten/xprsn](https://github.com/robinvdvleuten/xprsn) (1 week ago)
-- [chore(main): release 0.9.2](https://github.com/robinvdvleuten/padvinder/pull/86) on [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) (1 week ago)
+- [chore(main): release 1.0.1](https://github.com/robinvdvleuten/hlsdl/pull/11) on [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) (2 weeks ago)
+- [chore(main): release 0.13.1](https://github.com/robinvdvleuten/xprsn/pull/78) on [robinvdvleuten/xprsn](https://github.com/robinvdvleuten/xprsn) (2 weeks ago)
+- [chore(main): release 0.9.2](https://github.com/robinvdvleuten/padvinder/pull/86) on [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) (2 weeks ago)
