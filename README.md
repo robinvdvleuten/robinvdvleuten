@@ -14,8 +14,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.59.0](https://github.com/fallow-rs/fallow/releases/tag/v3.59.0), 1 day ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
-- [commerceguys/addressing](https://github.com/commerceguys/addressing) ([v2.4.0](https://github.com/commerceguys/addressing/releases/tag/v2.4.0), 4 days ago) - A PHP addressing library, powered by CLDR and Google&#39;s address data.
+- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.59.0](https://github.com/fallow-rs/fallow/releases/tag/v3.59.0), 2 days ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
+- [commerceguys/addressing](https://github.com/commerceguys/addressing) ([v2.4.0](https://github.com/commerceguys/addressing/releases/tag/v2.4.0), 5 days ago) - A PHP addressing library, powered by CLDR and Google&#39;s address data.
 - [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.1](https://github.com/emersion/go-webdav/releases/tag/v0.8.1), 1 week ago) - A Go library for WebDAV, CalDAV and CardDAV
 
 #### 🔨 Latest Pull Requests I published
