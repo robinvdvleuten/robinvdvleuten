@@ -20,6 +20,6 @@
 
 #### 🔨 Latest Pull Requests I published
 
+- [Add Matter operational certificate encoding](https://github.com/TomHoenderdos/matter_ex/pull/19) on [TomHoenderdos/matter_ex](https://github.com/TomHoenderdos/matter_ex) (today)
 - [chore(main): release 1.0.1](https://github.com/robinvdvleuten/hlsdl/pull/11) on [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) (2 weeks ago)
 - [chore(main): release 0.13.1](https://github.com/robinvdvleuten/xprsn/pull/78) on [robinvdvleuten/xprsn](https://github.com/robinvdvleuten/xprsn) (2 weeks ago)
-- [chore(main): release 0.9.2](https://github.com/robinvdvleuten/padvinder/pull/86) on [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) (2 weeks ago)
