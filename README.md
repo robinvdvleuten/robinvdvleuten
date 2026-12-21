@@ -2,24 +2,24 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/waarmerk](https://github.com/robinvdvleuten/waarmerk) - Tiny and spoof-proof located diagnostics for JavaScript parsers (1 week ago)
-- [robinvdvleuten/sjabloon](https://github.com/robinvdvleuten/sjabloon) - Tiny, CSP-safe template engine for JavaScript (1 week ago)
-- [robinvdvleuten/padvinder](https://github.com/robinvdvleuten/padvinder) - Tiny, CSP-safe JSONPath engine for JavaScript (1 week ago)
+- [robinvdvleuten/homebrew-tap](https://github.com/robinvdvleuten/homebrew-tap) - My homebrew tap 🍺 (today)
+- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (today)
+- [robinvdvleuten/beancount](https://github.com/robinvdvleuten/beancount) - Fast, lightweight Beancount parser, formatter and editor written in Go (today)
 
 #### 🌱 My latest projects
 
+- [robinvdvleuten/gravi](https://github.com/robinvdvleuten/gravi) - 
+- [robinvdvleuten/huismus](https://github.com/robinvdvleuten/huismus) - 
 - [robinvdvleuten/tzatziki](https://github.com/robinvdvleuten/tzatziki) - Turn Go time zones into iCalendar VTIMEZONEs and back.
-- [robinvdvleuten/hearsay](https://github.com/robinvdvleuten/hearsay) - Find a provider&#39;s IMAP and CalDAV servers from an email address.
-- [robinvdvleuten/pim-mcp](https://github.com/robinvdvleuten/pim-mcp) - One login for your agent’s mail and calendar: an MCP server for IMAP and CalDAV
 
 #### 🔭 Latest releases I've contributed to
 
-- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v3.59.1](https://github.com/fallow-rs/fallow/releases/tag/v3.59.1), 2 days ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
-- [commerceguys/addressing](https://github.com/commerceguys/addressing) ([v2.4.0](https://github.com/commerceguys/addressing/releases/tag/v2.4.0), 1 week ago) - A PHP addressing library, powered by CLDR and Google&#39;s address data.
-- [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.1](https://github.com/emersion/go-webdav/releases/tag/v0.8.1), 1 week ago) - A Go library for WebDAV, CalDAV and CardDAV
+- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) ([v0.1.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/releases/tag/v0.1.0), today) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks
+- [robinvdvleuten/beancount](https://github.com/robinvdvleuten/beancount) ([v0.18.0](https://github.com/robinvdvleuten/beancount/releases/tag/v0.18.0), today) - Fast, lightweight Beancount parser, formatter and editor written in Go
+- [spatie/laravel-newsletter](https://github.com/spatie/laravel-newsletter) ([5.6.0](https://github.com/spatie/laravel-newsletter/releases/tag/5.6.0), today) - Manage newsletters in Laravel 
 
 #### 🔨 Latest Pull Requests I published
 
-- [Add Matter operational certificate encoding](https://github.com/TomHoenderdos/matter_ex/pull/19) on [TomHoenderdos/matter_ex](https://github.com/TomHoenderdos/matter_ex) (1 day ago)
-- [chore(main): release 1.0.1](https://github.com/robinvdvleuten/hlsdl/pull/11) on [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) (2 weeks ago)
-- [chore(main): release 0.13.1](https://github.com/robinvdvleuten/xprsn/pull/78) on [robinvdvleuten/xprsn](https://github.com/robinvdvleuten/xprsn) (2 weeks ago)
+- [chore: release 0.2.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/pull/25) on [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) (today)
+- [Log the router&#39;s read, write and invoke traces at debug](https://github.com/TomHoenderdos/matter_ex/pull/20) on [TomHoenderdos/matter_ex](https://github.com/TomHoenderdos/matter_ex) (today)
+- [chore: release 0.1.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/pull/24) on [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) (today)
