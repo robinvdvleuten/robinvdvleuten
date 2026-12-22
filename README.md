@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/gravi](https://github.com/robinvdvleuten/gravi) -  (1 day ago)
+- [robinvdvleuten/gravi](https://github.com/robinvdvleuten/gravi) -  (today)
+- [robinvdvleuten/huismus](https://github.com/robinvdvleuten/huismus) -  (today)
 - [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (1 day ago)
-- [robinvdvleuten/beancount](https://github.com/robinvdvleuten/beancount) - Fast, lightweight Beancount parser, formatter and editor written in Go (1 day ago)
 
 #### 🌱 My latest projects
 
@@ -20,6 +20,6 @@
 
 #### 🔨 Latest Pull Requests I published
 
+- [Validate the peer&#39;s certificate chain in CASE](https://github.com/TomHoenderdos/matter_ex/pull/21) on [TomHoenderdos/matter_ex](https://github.com/TomHoenderdos/matter_ex) (today)
 - [chore: release 0.2.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/pull/25) on [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) (1 day ago)
 - [Log the router&#39;s read, write and invoke traces at debug](https://github.com/TomHoenderdos/matter_ex/pull/20) on [TomHoenderdos/matter_ex](https://github.com/TomHoenderdos/matter_ex) (1 day ago)
-- [chore: release 0.1.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/pull/24) on [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) (1 day ago)
