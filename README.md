@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/huismus](https://github.com/robinvdvleuten/huismus) -  (1 day ago)
+- [robinvdvleuten/huismus](https://github.com/robinvdvleuten/huismus) -  (today)
 - [robinvdvleuten/gravi](https://github.com/robinvdvleuten/gravi) -  (1 day ago)
 - [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (2 days ago)
 
@@ -14,9 +14,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.2](https://github.com/emersion/go-webdav/releases/tag/v0.8.2), today) - A Go library for WebDAV, CalDAV and CardDAV
 - [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v4.0.0-rc.1](https://github.com/fallow-rs/fallow/releases/tag/v4.0.0-rc.1), today) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
 - [spatie/laravel-newsletter](https://github.com/spatie/laravel-newsletter) ([5.6.1](https://github.com/spatie/laravel-newsletter/releases/tag/5.6.1), today) - Manage newsletters in Laravel 
-- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) ([v0.1.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/releases/tag/v0.1.0), 2 days ago) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks
 
 #### 🔨 Latest Pull Requests I published
 
