@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/huismus](https://github.com/robinvdvleuten/huismus) -  (1 day ago)
-- [robinvdvleuten/gravi](https://github.com/robinvdvleuten/gravi) -  (2 days ago)
-- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (3 days ago)
+- [robinvdvleuten/pim-mcp](https://github.com/robinvdvleuten/pim-mcp) - One login for your agent’s mail and calendar: an MCP server for IMAP and CalDAV (today)
+- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (today)
+- [robinvdvleuten/homebrew-tap](https://github.com/robinvdvleuten/homebrew-tap) - My homebrew tap 🍺 (today)
 
 #### 🌱 My latest projects
 
@@ -14,9 +14,9 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) ([v0.2.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/releases/tag/v0.2.0), today) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks
 - [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v4.0.0](https://github.com/fallow-rs/fallow/releases/tag/v4.0.0), today) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
 - [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.2](https://github.com/emersion/go-webdav/releases/tag/v0.8.2), 1 day ago) - A Go library for WebDAV, CalDAV and CardDAV
-- [spatie/laravel-newsletter](https://github.com/spatie/laravel-newsletter) ([5.6.1](https://github.com/spatie/laravel-newsletter/releases/tag/5.6.1), 1 day ago) - Manage newsletters in Laravel 
 
 #### 🔨 Latest Pull Requests I published
 
