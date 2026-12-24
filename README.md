@@ -14,8 +14,8 @@
 
 #### 🔭 Latest releases I've contributed to
 
+- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v4.0.0](https://github.com/fallow-rs/fallow/releases/tag/v4.0.0), today) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
 - [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.2](https://github.com/emersion/go-webdav/releases/tag/v0.8.2), 1 day ago) - A Go library for WebDAV, CalDAV and CardDAV
-- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v4.0.0-rc.1](https://github.com/fallow-rs/fallow/releases/tag/v4.0.0-rc.1), 1 day ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
 - [spatie/laravel-newsletter](https://github.com/spatie/laravel-newsletter) ([5.6.1](https://github.com/spatie/laravel-newsletter/releases/tag/5.6.1), 1 day ago) - Manage newsletters in Laravel 
 
 #### 🔨 Latest Pull Requests I published
