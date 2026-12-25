@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/pim-mcp](https://github.com/robinvdvleuten/pim-mcp) - One login for your agent’s mail and calendar: an MCP server for IMAP and CalDAV (1 day ago)
-- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (1 day ago)
-- [robinvdvleuten/homebrew-tap](https://github.com/robinvdvleuten/homebrew-tap) - My homebrew tap 🍺 (1 day ago)
+- [robinvdvleuten/waarmerk](https://github.com/robinvdvleuten/waarmerk) - Tiny and spoof-proof located diagnostics for JavaScript parsers (today)
+- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (today)
+- [robinvdvleuten/json-from-script](https://github.com/robinvdvleuten/json-from-script) - 👮🏻 Tiny JSON parser for your CSP aware script tags. (today)
 
 #### 🌱 My latest projects
 
@@ -20,6 +20,6 @@
 
 #### 🔨 Latest Pull Requests I published
 
-- [Validate the peer&#39;s certificate chain in CASE](https://github.com/TomHoenderdos/matter_ex/pull/21) on [TomHoenderdos/matter_ex](https://github.com/TomHoenderdos/matter_ex) (3 days ago)
-- [chore: release 0.2.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/pull/25) on [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) (4 days ago)
-- [Log the router&#39;s read, write and invoke traces at debug](https://github.com/TomHoenderdos/matter_ex/pull/20) on [TomHoenderdos/matter_ex](https://github.com/TomHoenderdos/matter_ex) (4 days ago)
+- [ci: report failed tests to branch protection and test on Linux only](https://github.com/robinvdvleuten/hlsdl/pull/21) on [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) (today)
+- [ci: group GitHub Actions updates in Dependabot](https://github.com/robinvdvleuten/json-from-script/pull/54) on [robinvdvleuten/json-from-script](https://github.com/robinvdvleuten/json-from-script) (today)
+- [ci: group GitHub Actions updates in Dependabot](https://github.com/robinvdvleuten/trainingpeaks-mcp/pull/26) on [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) (today)
