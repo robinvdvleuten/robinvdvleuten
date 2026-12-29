@@ -2,8 +2,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [robinvdvleuten/huismus](https://github.com/robinvdvleuten/huismus) -  (1 day ago)
-- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (1 day ago)
+- [robinvdvleuten/huismus](https://github.com/robinvdvleuten/huismus) -  (today)
+- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (today)
 - [robinvdvleuten/homebrew-tap](https://github.com/robinvdvleuten/homebrew-tap) - My homebrew tap 🍺 (1 day ago)
 
 #### 🌱 My latest projects
@@ -20,6 +20,6 @@
 
 #### 🔨 Latest Pull Requests I published
 
+- [chore: release 0.4.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/pull/32) on [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) (today)
 - [chore: release 0.3.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/pull/31) on [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) (1 day ago)
 - [ci: report failed tests to branch protection and test on Linux only](https://github.com/robinvdvleuten/hlsdl/pull/21) on [robinvdvleuten/hlsdl](https://github.com/robinvdvleuten/hlsdl) (4 days ago)
-- [ci: group GitHub Actions updates in Dependabot](https://github.com/robinvdvleuten/json-from-script/pull/54) on [robinvdvleuten/json-from-script](https://github.com/robinvdvleuten/json-from-script) (4 days ago)
