@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [robinvdvleuten/gravi](https://github.com/robinvdvleuten/gravi) -  (today)
 - [robinvdvleuten/huismus](https://github.com/robinvdvleuten/huismus) -  (1 day ago)
 - [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (1 day ago)
-- [robinvdvleuten/homebrew-tap](https://github.com/robinvdvleuten/homebrew-tap) - My homebrew tap 🍺 (2 days ago)
 
 #### 🌱 My latest projects
 
