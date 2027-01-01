@@ -2,9 +2,9 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [robinvdvleuten/meercast](https://github.com/robinvdvleuten/meercast) - Meercast is a React Native based Jellyfin player that simulates linear television (today)
 - [robinvdvleuten/gravi](https://github.com/robinvdvleuten/gravi) -  (2 days ago)
 - [robinvdvleuten/huismus](https://github.com/robinvdvleuten/huismus) -  (3 days ago)
-- [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks (3 days ago)
 
 #### 🌱 My latest projects
 
