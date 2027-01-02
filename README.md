@@ -14,7 +14,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v4.2.0](https://github.com/fallow-rs/fallow/releases/tag/v4.2.0), 3 days ago) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
+- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) ([v4.3.0](https://github.com/fallow-rs/fallow/releases/tag/v4.3.0), today) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tests. Gates PRs and guides coding agents.
 - [robinvdvleuten/trainingpeaks-mcp](https://github.com/robinvdvleuten/trainingpeaks-mcp) ([v0.3.0](https://github.com/robinvdvleuten/trainingpeaks-mcp/releases/tag/v0.3.0), 5 days ago) - Let your agent read your workouts, fitness and race calendar: an MCP server for TrainingPeaks
 - [emersion/go-webdav](https://github.com/emersion/go-webdav) ([v0.8.2](https://github.com/emersion/go-webdav/releases/tag/v0.8.2), 1 week ago) - A Go library for WebDAV, CalDAV and CardDAV
 
